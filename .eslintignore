@@ -1,0 +1,12 @@
+node_modules/
+.wxt/
+.output/
+dist/
+build/
+*.min.js
+*.min.css
+bun.lock
+package-lock.json
+yarn.lock
+.git/
+public/
